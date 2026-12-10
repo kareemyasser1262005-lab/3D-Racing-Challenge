@@ -1,0 +1,6 @@
+pygame==2.6.1
+PyOpenGL
+PyOpenGL_accelerate
+trimesh==4.11.3
+scipy
+Pillow
